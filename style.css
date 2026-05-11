@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: whitesmoke;
+    font-family: Arial, sans-serif;
+}
+
+form{
+    text-align: center;
+    width: 600px;
+    height: 500px;
+    background-color: white;
+    padding: 20px;
+    margin: 40px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px lightgray;
+}
+
+h1,h3{
+    margin: 20px;
+    text-align: center;
+}
+
+h1{
+    color: green;
+}
+
+/* Text and password input */
+input[type="text"],
+input[type="password"]{
+    width: 400px;
+    height: 40px;
+    margin-top: 10px;
+    padding-left: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+/* Submit button */
+input[type="submit"]{
+    width: 100px;
+    height: 35px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover{
+    background-color: darkgreen;
+}
+
+.foot{
+    margin-top: 20px;
+}
